@@ -1,0 +1,14 @@
+startgroup
+  var float WARP = 0.0f;
+  var float4 TINT = float4(0.3, 0.5, 0.1, 0.0);
+
+  shaders crt
+endgroup
+
+startgroup
+  var float RESOLUTION = 8;
+  var float STRENGTH = 0.25;
+
+  shaders tft
+endgroup
+
