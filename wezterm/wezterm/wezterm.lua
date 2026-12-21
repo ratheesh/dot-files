@@ -29,12 +29,12 @@ return {
 
   -- fallback fonts
   font = wezterm.font_with_fallback({
-      { family = "Consolas Nerd Font", weight = "Regular", scale = 1.01 },
-      -- { family = "Maple Mono NF"  , weight = "Medium", scale = 1.00 },
-      { family = "Symbola" , scale = 1.00 },
-      { family = "Symbols Nerd Font" , scale = 1.00 },
+    { family = "Consolas Nerd Font", weight = "Regular", scale = 1.01 },
+    -- { family = "Maple Mono NF"  , weight = "Medium", scale = 1.00 },
+    { family = "Symbola" , scale = 1.00 },
+    { family = "Symbols Nerd Font" , scale = 1.00 },
   }),
-  font_size = 15.25,
+  font_size = 15.0,
 
   -- default_prog = { 'C:\\Windows\\System32\\bash.exe', '--login', '-i' },
 
@@ -42,7 +42,6 @@ return {
   scrollback_lines = 50000,
   hyperlink_rules = wezterm.default_hyperlink_rules(),
   -- use_cap_height_to_scale_fallback_fonts = true,
-  -- font_hinting = "Full",
   -- freetype_load_flags = 'NO_BITMAP',
   enable_tab_bar = false,
   window_close_confirmation = 'NeverPrompt',
@@ -55,7 +54,8 @@ return {
   allow_square_glyphs_to_overflow_width = "Always",
   -- force_reverse_video_cursor = false,
 
-  front_end = "OpenGL"; --"WebGpu",
+  -- front_end = "OpenGL"; --"WebGpu",
+  front_end = "WebGpu";
   webgpu_power_preference = "LowPower",
 
   ssh_backend = "LibSsh",
@@ -68,38 +68,38 @@ return {
   window_decorations = "TITLE|RESIZE",
   window_background_opacity = 1.0,
   window_padding = {
-      left   = 3,
-      right  = 1,
-      top    = 2,
-      bottom = 2,
+    left   = 3,
+    right  = 1,
+    top    = 2,
+    bottom = 2,
   },
 
   visual_bell = {
-      fade_in_function = "Constant",
-      fade_in_duration_ms  = 0,
-      fade_out_function = "Constant",
-      fade_out_duration_ms = 0,
+    fade_in_function = "Constant",
+    fade_in_duration_ms  = 0,
+    fade_out_function = "Constant",
+    fade_out_duration_ms = 0,
   },
 
   colors = {
     cursor_bg = '#52ad70',
     cursor_fg = 'black',
     cursor_border = '#52ad70',
-	},
+  },
 
-	ssh_domains = {
+  ssh_domains = {
     --[[ {
       name = 'xxxxxx',
       remote_address = '192.168.XXX.XXX:XXXX',
-	  username = 'xxxxxxxx',
+      username = 'xxxxxxxx',
       ssh_option = {
         identityfile = '~/.ssh/id_xxx.pub',
       },
     }, ]]
-	},
-	audible_bell = "Disabled",
-	force_reverse_video_cursor = true,
-	warn_about_missing_glyphs = false,
+  },
+  audible_bell = "Disabled",
+  force_reverse_video_cursor = true,
+  warn_about_missing_glyphs = false,
   keys = {
     {
       key = "Return",
@@ -107,4 +107,4 @@ return {
       action = wezterm.action.SendString("\x1b[13;5u"),
     },
   },
-  }
+}
