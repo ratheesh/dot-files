@@ -48,7 +48,8 @@ return {
   cursor_thickness = 2,
   underline_position = -3,
   underline_thickness = "250%",
-  -- line_height=1.1,
+  line_height=1.05,
+  custom_block_glyphs = true,
   -- line_width=1.1,
   adjust_window_size_when_changing_font_size = false,
   allow_square_glyphs_to_overflow_width = "Always",
@@ -57,6 +58,9 @@ return {
   -- front_end = "OpenGL"; --"WebGpu",
   front_end = "WebGpu";
   webgpu_power_preference = "LowPower",
+  macos_window_background_blur = 0,
+  animation_fps = 1,
+  cursor_blink_rate = 0,
 
   ssh_backend = "LibSsh",
 
@@ -65,8 +69,8 @@ return {
   -- cursor_blink_ease_in  = "Constant",
   -- cursor_blink_rate     = 0,
   enable_wayland = false,
-  window_decorations = "TITLE|RESIZE",
-  window_background_opacity = 1.0,
+  -- window_decorations = "TITLE|RESIZE",
+  window_background_opacity = 0.99,
   window_padding = {
     left   = 3,
     right  = 1,
